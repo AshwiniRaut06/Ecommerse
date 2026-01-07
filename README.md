@@ -36,3 +36,69 @@ This is a full-stack **E-commerce web application** that provides users with an 
 ---
 
 ## 📂 Project Structure
+
+ecommerce-website/
+│
+├── frontend/
+│ ├── index.html
+│ ├── css/
+│ └── js/
+│
+├── backend/
+│ ├── controllers/
+│ ├── models/
+│ └── services/
+│
+├── database/
+│ └── ecommerce.sql
+│
+├── README.md
+└── .gitignore
+
+
+---
+
+## ⚙️ Installation & Setup
+1. Clone the repository  
+   ```bash
+   git clone https://github.com/your-username/ecommerce-website.git
+
+
+Open the project in VS Code
+
+Configure the database
+
+Import ecommerce.sql into MySQL
+
+Update database credentials in backend configuration file
+
+Run the application
+
+Start backend server
+
+Open frontend in browser
+
+🎯 Purpose of the Project
+
+The objective of this project is to gain hands-on experience with:
+
+Full-stack web development
+
+Database integration
+
+User authentication
+
+CRUD operations
+
+Real-world application workflow
+
+🚀 Future Enhancements
+
+Online payment gateway integration
+
+Product search and filter
+
+Order tracking system
+
+Email notifications
+
